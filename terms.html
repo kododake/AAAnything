@@ -41,6 +41,7 @@
       background-color: var(--bg-color);
       margin: 0;
       padding: 0;
+      overflow-x: hidden;
     }
     header {
       border-bottom: 1px solid var(--border-color);
@@ -57,6 +58,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
     }
     .brand {
       font-size: 1.25rem;
@@ -66,16 +68,27 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .brand img {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      flex-shrink: 0;
     }
     .nav-links {
       display: flex;
+      align-items: center;
       gap: 20px;
+      flex-wrap: nowrap;
     }
     .nav-links a {
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
+      white-space: nowrap;
       transition: color 0.2s;
     }
     .nav-links a:hover {
@@ -137,6 +150,7 @@
     a {
       color: var(--primary);
       text-decoration: none;
+      overflow-wrap: anywhere;
     }
     a:hover {
       text-decoration: underline;
@@ -176,18 +190,40 @@
       color: var(--text-muted);
       font-size: 0.9rem;
     }
+    @media (max-width: 640px) {
+      header { padding: 12px 14px; }
+      .nav-container { gap: 8px; }
+      .brand { font-size: 1.05rem; gap: 6px; }
+      .brand img { width: 24px; height: 24px; }
+      .nav-links { gap: 11px; }
+      .nav-links a { font-size: 0.84rem; }
+      .container { padding: 24px 14px 56px; }
+      .doc-card { padding: 22px 16px; border-radius: 12px; }
+      h1 { font-size: 1.55rem; line-height: 1.3; }
+      h2 { font-size: 1.2rem; margin-top: 28px; }
+      p, li { font-size: 0.95rem; }
+      ul, ol { padding-left: 20px; }
+      .warning-box { padding: 16px; }
+    }
+    @media (max-width: 380px) {
+      header { padding: 10px 10px; }
+      .brand { font-size: 0.95rem; gap: 5px; }
+      .brand img { width: 22px; height: 22px; }
+      .nav-links { gap: 8px; }
+      .nav-links a { font-size: 0.78rem; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <img src="assets/icon.png" alt="AA Anything Logo" style="width: 28px; height: 28px; border-radius: 6px;">
+        <img src="assets/icon.png" alt="AA Anything Logo">
         AA Anything
       </a>
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="terms.html">Terms of Service</a>
+        <a href="terms.html">Terms</a>
         <a href="privacy.html">Privacy</a>
         <a href="https://github.com/kododake/AAAnything" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>

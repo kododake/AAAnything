@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy - AA Anything</title>
+  <link rel="canonical" href="https://aaanything.kododake.com/privacy.html">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
   <style>
@@ -15,6 +16,7 @@
       --border-color: #1e293b;
       --primary: #3b82f6;
       --code-bg: #1e293b;
+      --callout-bg: rgba(59, 130, 246, 0.1);
     }
     @media (prefers-color-scheme: light) {
       :root {
@@ -25,6 +27,7 @@
         --border-color: #e2e8f0;
         --primary: #2563eb;
         --code-bg: #f1f5f9;
+        --callout-bg: rgba(37, 99, 235, 0.06);
       }
     }
     * { box-sizing: border-box; }
@@ -35,6 +38,7 @@
       background-color: var(--bg-color);
       margin: 0;
       padding: 0;
+      overflow-x: hidden;
     }
     header {
       border-bottom: 1px solid var(--border-color);
@@ -51,6 +55,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
     }
     .brand {
       font-size: 1.25rem;
@@ -60,16 +65,27 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .brand img {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      flex-shrink: 0;
     }
     .nav-links {
       display: flex;
+      align-items: center;
       gap: 20px;
+      flex-wrap: nowrap;
     }
     .nav-links a {
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
+      white-space: nowrap;
       transition: color 0.2s;
     }
     .nav-links a:hover {
@@ -127,6 +143,32 @@
     li {
       margin-bottom: 8px;
     }
+    .callout {
+      background: var(--callout-bg);
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border: 1px solid var(--border-color);
+      vertical-align: top;
+    }
+    th {
+      background: var(--code-bg);
+      font-weight: 700;
+    }
     code {
       background: var(--code-bg);
       padding: 2px 6px;
@@ -137,6 +179,7 @@
     a {
       color: var(--primary);
       text-decoration: none;
+      overflow-wrap: anywhere;
     }
     a:hover {
       text-decoration: underline;
@@ -148,13 +191,36 @@
       color: var(--text-muted);
       font-size: 0.9rem;
     }
+    @media (max-width: 640px) {
+      header { padding: 12px 14px; }
+      .nav-container { gap: 8px; }
+      .brand { font-size: 1.05rem; gap: 6px; }
+      .brand img { width: 24px; height: 24px; }
+      .nav-links { gap: 11px; }
+      .nav-links a { font-size: 0.84rem; }
+      .container { padding: 24px 14px 56px; }
+      .doc-card { padding: 22px 16px; border-radius: 12px; }
+      h1 { font-size: 1.6rem; line-height: 1.3; }
+      h2 { font-size: 1.2rem; margin-top: 28px; }
+      h3 { font-size: 1.02rem; }
+      p, li { font-size: 0.95rem; }
+      ul, ol { padding-left: 20px; }
+      th, td { padding: 9px 10px; font-size: 0.86rem; }
+    }
+    @media (max-width: 380px) {
+      header { padding: 10px 10px; }
+      .brand { font-size: 0.95rem; gap: 5px; }
+      .brand img { width: 22px; height: 22px; }
+      .nav-links { gap: 8px; }
+      .nav-links a { font-size: 0.78rem; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <img src="assets/icon.png" alt="AA Anything Logo" style="width: 28px; height: 28px; border-radius: 6px;">
+        <img src="assets/icon.png" alt="AA Anything Logo">
         AA Anything
       </a>
       <div class="nav-links">
@@ -170,94 +236,157 @@
     <div class="doc-card">
       <h1>Privacy Policy</h1>
       <div class="meta">
-        <p><strong>Last Updated:</strong> October 11, 2026</p>
-        <p><strong>Product:</strong> AA Anything</p>
-        <p><strong>Author / Publisher:</strong> Kododake</p>
+        <p><strong>Last Updated:</strong> December 4, 2026</p>
+        <p><strong>Application:</strong> AA Anything</p>
+        <p><strong>Developer / Publisher:</strong> Kododake</p>
+        <p><strong>Official Website:</strong> <a href="https://aaanything.kododake.com" target="_blank" rel="noopener noreferrer">https://aaanything.kododake.com</a></p>
         <p><strong>Repository:</strong> <a href="https://github.com/kododake/AAAnything" target="_blank" rel="noopener noreferrer">https://github.com/kododake/AAAnything</a></p>
       </div>
 
       <h2>1. Overview and Core Philosophy</h2>
-      <p>Your privacy is of paramount importance. <strong>AA Anything</strong> is engineered under principles of data minimization and privacy-by-design. We do not sell, rent, monetize, or harvest personal data.</p>
-      <p><strong>No Account Required for Standard Free Use:</strong> You can download and use all standard free compatibility features (such as patching verified media players like VLC) completely anonymously without creating an account, without signing in, and without providing any payment information.</p>
+      <p>Your privacy is of paramount importance to us. This Privacy Policy explains how <strong>AA Anything</strong> ("the Application"), developed and published by <strong>Kododake</strong> ("we", "our", or "us"), accesses, collects, uses, stores, shares, and protects user data.</p>
+      <p><strong>AA Anything</strong> is engineered under principles of data minimization and privacy-by-design. We do not sell, rent, trade, or monetize your personal data, and we do not display third-party behavioral advertising.</p>
+      <p><strong>Optional Sign-In (Free Tier Works Anonymously):</strong> You can download and use standard free features (such as patching supported media players like VLC) without creating an account, without signing in with Google, and without providing payment information.</p>
 
       <h2>2. On-Device Processing (No App Data Uploaded)</h2>
-      <p>All core APK patching operations—including package unpacking, Android manifest inspection, display metadata adjustments, and cryptographic package re-signing—are executed <strong>strictly on your local device</strong>.</p>
+      <p>All core APK patching operations—including package inspection, Android manifest adjustments, display metadata updates, and cryptographic package re-signing—are executed <strong>strictly locally on your Android device</strong>.</p>
       <ul>
-        <li>No application files, APK binaries, login sessions, or private data from other applications are ever uploaded to or processed by our servers.</li>
-        <li>Your signing configurations and cryptographic keys generated by the Application reside exclusively in your local device's isolated application storage.</li>
+        <li>No APK binaries, installed application lists, login sessions, or private data from third-party applications are ever uploaded to or processed by our servers.</li>
+        <li>Signing configurations and local cryptographic keys generated by the Application remain exclusively inside your device's isolated application storage.</li>
       </ul>
 
-      <h2>3. Information We Collect and Network Communications</h2>
+      <h2>3. Data We Access, Collect, and How We Use It</h2>
 
-      <h3>A. Minimal Aggregate Telemetry (Self-Hosted Umami)</h3>
-      <p>To verify service availability and monitor general adoption, the Application connects to a privacy-first, self-hosted analytics instance:</p>
+      <h3>A. Google Account &amp; Authentication Data (Google Sign-In / Firebase Authentication)</h3>
+      <p>Signing in with your Google Account is <strong>optional</strong>. You may choose to sign in to view your account status, subscribe to Pro features, or restore an existing Pro subscription across devices. When you explicitly choose to sign in using Google Sign-In (powered by <strong>Google Firebase Authentication</strong>), the Application accesses only the following basic Google user data:</p>
       <ul>
-        <li><strong>No Cookies or Tracking Fingerprints:</strong> The service does not use browser cookies or harvest device fingerprints.</li>
-        <li><strong>No IP Address Logging:</strong> IP addresses are never retained or stored in database records.</li>
-        <li><strong>Pseudonymous Installation Identifier:</strong> To ensure accurate count deduplication without tracking individual identities, the Application generates a random, app-specific pseudonymous installation identifier (UUID) stored locally. This identifier contains no hardware-level serial numbers and cannot be used to trace personal identity.</li>
-        <li><strong>Collected Events:</strong> Records only general aggregate statistics such as the frequency of application launches and active application version numbers.</li>
+        <li><strong>Email Address (<code>email</code> scope):</strong> Used to authenticate your account via Firebase, match your account with your Stripe subscription record, restore Pro access on your device, and respond to support or data deletion requests.</li>
+        <li><strong>Basic Profile Information — Display Name &amp; Profile Photo URL (<code>profile</code> scope):</strong> Used <strong>strictly on-device to display your signed-in account name and avatar</strong> inside the Application's account interface. Your display name and profile photo URL are <strong>never transmitted to or stored on our licensing backend servers</strong>.</li>
+        <li><strong>Firebase User ID (UID) &amp; Authentication Tokens:</strong> Used to maintain your authenticated session and verify your identity securely when communicating with our license restoration endpoint.</li>
+      </ul>
+      <p><strong>When Not Signed In:</strong> If you do not sign in, the Application does not access any Google Account data, does not transmit personal identity data, and operates anonymously.</p>
+
+      <h3>B. License Verification &amp; Anti-Abuse Protection (Cloudflare)</h3>
+      <p>When managing or verifying a Pro subscription, the Application communicates over HTTPS with our licensing backend hosted on <strong>Cloudflare Workers</strong> and <strong>Cloudflare Workers KV</strong>:</p>
+      <ul>
+        <li><strong>Signed License Tokens:</strong> Cryptographically signed tokens used to confirm active subscription status without repeatedly querying payment servers.</li>
+        <li><strong>App-Generated Device Identifier:</strong> A randomly generated, app-specific UUID stored locally on your device. It is <strong>not</strong> a hardware identifier (such as IMEI, Android SSAID, or MAC address) and is used strictly to enforce simultaneous device limits and device transfer quotas.</li>
+        <li><strong>Subscription &amp; Refund Eligibility Metadata:</strong> Cached license status (e.g., active, canceled, refunded), subscription period end timestamp, device switch timestamps (rolling 24-hour window), and refund status flags to prevent license and refund abuse.</li>
+        <li><strong>Transient Network Metadata:</strong> Processed temporarily at the Cloudflare network edge solely to protect our API from abuse and denial-of-service attacks.</li>
       </ul>
 
-      <h3>B. Application Update Checks (GitHub API)</h3>
-      <p>The Application periodically queries the public <strong>GitHub Releases API</strong> to check whether a newer version of the software is available.</p>
+      <h3>C. Billing &amp; Payment Processing (Stripe)</h3>
+      <p>Paid Pro subscriptions are processed directly by <strong>Stripe, Inc.</strong>:</p>
       <ul>
-        <li>These requests retrieve public release metadata only.</li>
-        <li>No personal data, user credentials, or device identifiers are transmitted during update checks.</li>
+        <li>We <strong>never collect, view, process, or store</strong> your credit card numbers, CVV codes, or banking credentials. Payment information is handled exclusively by Stripe under PCI-DSS standards (<a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe Privacy Policy</a>).</li>
+        <li>Your email address and Stripe customer/subscription identifiers are used strictly to provision Pro features, synchronize subscription lifecycle changes (renewals, cancellations, refunds), and provide access to the Stripe Customer Portal.</li>
       </ul>
 
-      <h3>C. User Account &amp; Authentication (Paid Pro Tier Only)</h3>
-      <p>Signing in is <strong>optional and only required if you choose to activate paid Pro features</strong> to manage your subscription across devices:</p>
+      <h3>D. Minimal Aggregate Telemetry (Self-Hosted Umami)</h3>
+      <p>To monitor general service availability and version adoption, the Application sends minimal aggregate events to a privacy-first, self-hosted Umami analytics instance:</p>
       <ul>
-        <li><strong>Authentication Infrastructure:</strong> Account verification is powered securely by <strong>Google Firebase Authentication</strong>.</li>
-        <li><strong>Data Processed:</strong> Only when you actively choose to sign in (such as via Google Sign-In), Firebase processes your verified email address, a unique Firebase User ID (UID), and authentication timestamps (e.g., account creation and sign-in timestamps).</li>
-        <li><strong>When Not Signed In (Free Tier / Anonymous Use):</strong> If you are not signed in, the Application <strong>never connects to or communicates with Firebase servers</strong>. Authentication is completely bypassed, and zero account or identity data is collected or transmitted.</li>
+        <li><strong>No Cookies, No IP Storage, No Fingerprinting:</strong> Browser cookies are not used, IP addresses are not stored in analytics databases, and hardware fingerprints are not collected.</li>
+        <li><strong>Pseudonymous Installation UUID:</strong> A random, app-specific UUID stored locally solely to deduplicate aggregate counts without identifying any individual.</li>
+        <li><strong>Collected Events:</strong> Only aggregate application launch events and app version numbers.</li>
       </ul>
 
-      <h3>D. License Verification &amp; Anti-Abuse Protection (Paid Pro Tier Only)</h3>
-      <p>When an authenticated Pro user accesses licensing features, the Application securely communicates with our verification backend (hosted on <strong>Cloudflare</strong> infrastructure):</p>
+      <h3>E. Application Update Checks (GitHub Releases API)</h3>
+      <p>The Application periodically queries the public <strong>GitHub Releases API</strong> to check for newer releases. These requests fetch public release metadata only and transmit no personal data, account credentials, or device identifiers.</p>
+
+      <h2>4. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+      <div class="callout">
+        <p><strong>AA Anything's</strong> use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements.</p>
+      </div>
       <ul>
-        <li><strong>License Synchronization:</strong> Synchronizes cryptographically validated tokens to confirm active subscription status.</li>
-        <li><strong>App-Generated Device Identifier:</strong> To prevent unauthorized license sharing and ensure smooth device transfers, the Application generates a random, app-specific device identifier stored locally. This is not a hardware identifier (such as an IMEI or MAC address) and is used strictly to enforce fair simultaneous device limits and active licensing integrity.</li>
-        <li><strong>Transient Rate Limiting:</strong> Transient network metadata may be processed temporarily by Cloudflare edge servers to protect the API infrastructure against abuse and denial-of-service attacks.</li>
+        <li>We only request and use the minimum Google Account data (email address and basic profile info) necessary to provide user-facing authentication, account display, and subscription restoration features.</li>
+        <li>We <strong>never</strong> transfer, sell, or share Google user data with advertising networks, data brokers, or information resellers.</li>
+        <li>We <strong>never</strong> use Google user data for targeted advertising, creditworthiness determination, or training generalized artificial intelligence (AI) or machine learning (ML) models.</li>
+        <li>Human access to Google user data is strictly prohibited except when necessary with your explicit consent (such as resolving a support or deletion request you initiate) or as required to comply with applicable law.</li>
       </ul>
 
-      <h3>E. Billing &amp; Payment Processing via Stripe (Paid Pro Tier Only)</h3>
-      <p>Subscription billing is processed directly through <strong>Stripe, Inc.</strong>:</p>
+      <h2>5. Data Sharing and Third-Party Service Providers</h2>
+      <p>We do not sell or share your personal data with third parties for marketing or commercial resale. We share limited operational data strictly with the following core infrastructure providers solely to operate the Application, or when required by applicable law:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Service Provider</th>
+              <th>Data Processed</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google LLC</strong><br>(Google Sign-In / Firebase Authentication)</td>
+              <td>Email address, Firebase UID, authentication tokens (display name &amp; photo URL used locally in app UI only)</td>
+              <td>User authentication and secure identity verification (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>Cloudflare, Inc.</strong><br>(Workers &amp; Workers KV)</td>
+              <td>Email address, Stripe customer ID, app-generated device UUID, license status, signed tokens</td>
+              <td>License verification, device transfer protection, and API edge security (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>Stripe, Inc.</strong></td>
+              <td>Email address, payment details (entered directly on Stripe), subscription &amp; refund metadata</td>
+              <td>Subscription billing, invoicing, and Customer Portal management (<a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe Privacy</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>GitHub, Inc.</strong></td>
+              <td>None (public release metadata fetched only)</td>
+              <td>Hosting public release packages and documentation</td>
+            </tr>
+            <tr>
+              <td><strong>Self-Hosted Umami</strong><br>(Operated by Kododake)</td>
+              <td>Random pseudonymous installation UUID, app version, launch count</td>
+              <td>Anonymous aggregate usage and stability monitoring</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>6. Data Protection and Security Measures</h2>
+      <p>We implement technical and organizational safeguards designed to protect all user data against unauthorized access, alteration, disclosure, or destruction:</p>
       <ul>
-        <li>We <strong>never collect, handle, or store</strong> credit card numbers or banking credentials. All payment details are processed under Stripe's own security standards (<a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe Privacy Policy</a>).</li>
-        <li>Your email address and Stripe customer reference are linked with your authentication account strictly to provision Pro privileges and grant access to self-service subscription management in the Stripe Customer Portal.</li>
+        <li><strong>Encryption in Transit:</strong> All communications between the Application, Firebase, our Cloudflare Workers backend, and Stripe are encrypted using modern HTTPS/TLS protocols.</li>
+        <li><strong>Encrypted Local Storage:</strong> On your Android device, license authentication tokens are encrypted using Android Keystore-backed AES-GCM encryption and stored within private, sandboxed application storage.</li>
+        <li><strong>Cryptographic Verification:</strong> License tokens and Stripe webhook events are verified using HMAC-SHA256 cryptographic signatures with constant-time comparison to prevent forgery and tampering.</li>
+        <li><strong>Data Minimization &amp; Least Privilege:</strong> Backend storage retains only the minimum fields required for license status and anti-abuse enforcement, and never stores payment card details or Google profile photos.</li>
       </ul>
 
-      <h2>4. Third-Party Service Providers</h2>
-      <p>We do not share your data with advertising networks or data brokers. Third-party providers are utilized strictly for core operational infrastructure:</p>
+      <h2>7. Data Retention, Account Deletion, and Revoking Access</h2>
+      <p>We retain user data only for as long as necessary to provide the Application's services, prevent fraud, or fulfill legal obligations:</p>
       <ul>
-        <li><strong>Cloudflare, Inc.:</strong> API gateway security, edge distribution, and transient threat mitigation.</li>
-        <li><strong>Google Firebase (Google LLC):</strong> Identity management and secure authentication for Pro tier users (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>).</li>
-        <li><strong>Stripe, Inc.:</strong> Secure payment processing and subscription lifecycle management.</li>
-        <li><strong>GitHub (GitHub, Inc.):</strong> Hosting application release packages, project documentation.</li>
+        <li><strong>Firebase Authentication Records:</strong> Retained while your account remains active and deleted promptly upon account deletion request.</li>
+        <li><strong>Cloudflare KV License Cache:</strong> Retained while your subscription or license record is active; device bindings are removed upon logout, device transfer, or subscription cancellation, and records are purged upon account deletion.</li>
+        <li><strong>Stripe Billing &amp; Refund Records:</strong> Retained by Stripe as required for financial accounting, tax compliance, and enforcement of our one-time refund policy.</li>
+        <li><strong>Aggregate Analytics (Umami):</strong> Contains no personally identifiable information and is retained solely as anonymous aggregate statistics.</li>
+      </ul>
+      <p><strong>How You Can Control, Delete, or Revoke Your Data:</strong></p>
+      <ul>
+        <li><strong>Sign Out on Device:</strong> You can sign out at any time from within the Application's Account/Subscription screen to immediately clear locally stored tokens and cached account information.</li>
+        <li><strong>Revoke Google Account Access:</strong> You can revoke AA Anything's access to your Google Account at any time via your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page.</li>
+        <li><strong>Request Account &amp; Data Deletion:</strong> You may request permanent deletion of your Firebase account and associated licensing records at any time through our official contact form at <a href="https://kododake.com" target="_blank" rel="noopener noreferrer">https://kododake.com</a>. Requests are processed promptly (typically within 30 days). Active recurring subscriptions should be cancelled via the Stripe Customer Portal prior to account deletion.</li>
       </ul>
 
-      <h2>5. Data Retention and Account Deletion</h2>
-      <p>Authentication and licensing records are maintained only as long as your account remains active. You maintain full ownership over your data:</p>
+      <h2>8. International Users &amp; Privacy Rights (GDPR / CCPA)</h2>
+      <p>Depending on your jurisdiction (including the EEA, UK, and California), you have the right to:</p>
       <ul>
-        <li><strong>Account Deletion:</strong> You may request permanent deletion of your account and associated authentication records at any time directly through the contacting us via our contact form at <a href="https://kododake.com" target="_blank" rel="noopener noreferrer">https://kododake.com</a>.</li>
-        <li>Upon account deletion, your authentication record and active licensing links are permanently purged from our systems. Ongoing recurring subscriptions may be cancelled via the Stripe Customer Portal prior to account deletion.</li>
+        <li>Request access to, correction of, or deletion of personal data we hold about you (such as your email address and licensing record).</li>
+        <li>Withdraw consent for Google Sign-In at any time by signing out or revoking access in your Google Account settings.</li>
+        <li>Use the Application's free features without creating an account or providing any personal data.</li>
       </ul>
 
-      <h2>6. International Users &amp; Privacy Rights (GDPR / CCPA)</h2>
-      <p>Under applicable international privacy frameworks (including GDPR):</p>
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect feature updates, operational improvements, or legal requirements. Any updates will be published at <a href="https://aaanything.kododake.com/privacy.html">https://aaanything.kododake.com/privacy.html</a> with an updated "Last Updated" date.</p>
+
+      <h2>10. Contact and Inquiries</h2>
+      <p>If you have questions about this Privacy Policy, how Google user data is handled, or wish to submit a data deletion request, please contact <strong>Kododake</strong> via our official channels:</p>
       <ul>
-        <li>Pro users retain the right to access, review, or request deletion of their personal identity records (email address and account authentication identifier).</li>
-        <li>Users who are not signed in (free-tier / anonymous users) remain fully anonymous, as no personal account profiles, Firebase records, or identifiable dossiers are collected or maintained.</li>
+        <li><strong>Official Contact Form:</strong> <a href="https://kododake.com" target="_blank" rel="noopener noreferrer">https://kododake.com</a></li>
+        <li><strong>Application Homepage:</strong> <a href="https://aaanything.kododake.com" target="_blank" rel="noopener noreferrer">https://aaanything.kododake.com</a></li>
+        <li><strong>GitHub Repository:</strong> <a href="https://github.com/kododake/AAAnything" target="_blank" rel="noopener noreferrer">https://github.com/kododake/AAAnything</a></li>
       </ul>
-
-      <h2>7. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy from time to time to reflect operational or architectural improvements. Updates will be published directly in the documentation repository and official website.</p>
-
-      <h2>8. Contact and Inquiries</h2>
-      <p>For privacy inquiries, data deletion requests, or technical support, please contact us via our official channels:<br>
-      &bull; <strong>Official Website &amp; Contact Form:</strong> <a href="https://kododake.com" target="_blank" rel="noopener noreferrer">https://kododake.com</a><br>
-      &bull; <strong>GitHub Repository:</strong> <a href="https://github.com/kododake/AAAnything" target="_blank" rel="noopener noreferrer">https://github.com/kododake/AAAnything</a></p>
     </div>
   </div>
 

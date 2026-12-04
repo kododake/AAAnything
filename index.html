@@ -66,6 +66,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
     }
     .brand {
       font-size: 1.35rem;
@@ -76,16 +77,27 @@
       align-items: center;
       gap: 10px;
       letter-spacing: -0.5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      flex-shrink: 0;
     }
     .nav-links {
       display: flex;
+      align-items: center;
       gap: 20px;
+      flex-wrap: nowrap;
     }
     .nav-links a {
       color: var(--text-muted);
       text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
+      white-space: nowrap;
       transition: color 0.2s;
     }
     .nav-links a:hover {
@@ -224,7 +236,7 @@
     }
     .feature-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
       gap: 24px;
       margin-bottom: 64px;
     }
@@ -266,7 +278,7 @@
     }
     .steps-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
       gap: 24px;
       margin-top: 28px;
     }
@@ -308,9 +320,30 @@
       color: var(--primary);
     }
     @media (max-width: 640px) {
-      .hero h1 { font-size: 2.5rem; }
-      .hero p { font-size: 1.1rem; }
-      .steps-container { padding: 24px; }
+      header { padding: 12px 14px; }
+      .nav-container { gap: 8px; }
+      .brand { font-size: 1.05rem; gap: 6px; }
+      .brand img { width: 24px; height: 24px; border-radius: 6px; }
+      .nav-links { gap: 11px; }
+      .nav-links a { font-size: 0.84rem; }
+      .container { padding: 36px 16px 64px; }
+      .hero { margin-bottom: 44px; }
+      .hero h1 { font-size: 2.15rem; letter-spacing: -0.5px; }
+      .hero p { font-size: 1rem; margin-bottom: 28px; }
+      .cta-group { flex-direction: column; align-items: stretch; }
+      .btn { width: 100%; justify-content: center; padding: 14px 20px; font-size: 1rem; }
+      .hero-showcase { margin-top: 32px; }
+      .safety-banner { flex-direction: column; gap: 10px; padding: 18px 16px; margin-bottom: 40px; }
+      .section-title { font-size: 1.65rem; margin-bottom: 24px; }
+      .feature-card { padding: 24px 20px; }
+      .steps-container { padding: 24px 18px; margin-bottom: 44px; }
+    }
+    @media (max-width: 380px) {
+      header { padding: 10px 10px; }
+      .brand { font-size: 0.95rem; gap: 5px; }
+      .brand img { width: 22px; height: 22px; }
+      .nav-links { gap: 8px; }
+      .nav-links a { font-size: 0.78rem; }
     }
   </style>
 </head>
@@ -318,12 +351,12 @@
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <img src="assets/icon.png" alt="AA Anything Logo" style="width: 32px; height: 32px; border-radius: 8px;">
+        <img src="assets/icon.png" alt="AA Anything Logo">
         AA Anything
       </a>
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="terms.html">Terms of Service</a>
+        <a href="terms.html">Terms</a>
         <a href="privacy.html">Privacy</a>
         <a href="https://github.com/kododake/AAAnything" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
