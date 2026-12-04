@@ -13,7 +13,7 @@
 **AA Anything** unlocks the full potential of your vehicle's display—letting you project and enjoy your favorite everyday apps like **VLC media player, Firefox, live trackers, and handy utilities** directly on Android Auto without rooting your phone. Make every parked break, charging stop, and road trip downtime more enjoyable!
 
 <p align="center">
-  <img src="assets/aaanything.png" alt="AA Anything in Action — Bring Your Favorite Apps to Android Auto" width="100%">
+  <img src="assets/aaanything2.jpg" alt="AA Anything in Action — Bring Your Favorite Apps to Android Auto" width="70%">
 </p>
 
 ---
